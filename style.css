@@ -1,0 +1,239 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    /* text-align: center; */
+}
+nav
+{
+    /* border: 1px solid blue; */
+    background-color: rgba(245, 245, 247, .8);
+    position: fixed;
+    top: 0;
+    width: 100vw;
+
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    /* padding-left: 20px;
+    padding-right: 20px; */
+
+    
+}
+li{
+      padding-left: 20px;
+      padding-right: 20px;
+}
+.div0
+{
+    margin-top: 50px;
+}
+.herosection
+{
+    /* border: 2px solid red; */
+    /* background-image: url(./appleimg.jpg); */
+    margin-top: 20px;
+    color: white;
+    text-align: center;
+    margin: 0;
+    background-color: black;
+    height: 70vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    background-image: url(./appleimg.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 450px;
+    
+}
+.div1
+{
+    /* border: 2px solid purple; */
+    /* margin-bottom: 70px; */
+    margin-top: 70px;
+}
+.div1>h1{
+    font-size: 60px;
+}
+.div1>h2
+{
+    font-size: 50px;
+}
+.child1>h1{
+     font-size: 50px;
+}
+.child1>h2{
+        font-size: 20px;
+}
+.child2
+{
+    /* border: 2px solid yellow; */
+     /* margin-bottom: 70px; */
+}
+.child2>button
+{
+    height: 50px;
+    width: 100px;
+    border-radius: 50px;
+}
+.div0
+{
+    /* position: fixed; */
+    /* top: 800px;
+     */
+     /* bottom: 100px; */
+
+    /* height: 40px; */
+    /* width: 100px; */
+    /* background-image: url(./appleimg.jpg); */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    align-items: center;
+}
+.bodysection
+{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    height: 800px;
+    width: 100%;
+    /* border: 2px solid red; */
+    
+}
+.box
+{
+    /* border: 2px solid black; */
+    height: 700px;
+    width: 900px;
+    text-align: center;
+    background-image: url(./airpods.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: -300px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    margin-top: 30px;
+}
+.child1
+{
+    margin-top: 90px;
+}
+.child1>h2{
+    font-size: 50px;
+}
+/* .boximg
+{
+    background-image: url(./airpods.jpg);
+    height: 100px;
+    width: 500px;
+    background-size: cover;
+    background-position: max;
+} */
+ .parabody
+ {
+    display: flex;
+    /* flex-direction: column; */
+     /* align-items: center; */
+     justify-content: center;
+     /* text-align: center; */
+    /* border: 2px solid purple; */
+    height: 450px;
+    width: 100%;
+    text-align: justify;
+ }
+ .paradiv
+ {
+    /* border: 2px solid yellow; */
+    width: 50%;
+    text-align: center;
+ }
+ footer
+ {
+    height: 500px;
+    width: 100%;
+
+    /* align-items: center; */
+    /* border: 2px solid purple; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-around; */
+    align-items: center;
+
+ }
+ .wholediv
+ {
+    margin-top: 20px;
+    width: 60%;
+   border-top: 1px solid black;
+   display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+     border-bottom: 1px solid black;
+   
+    
+
+ }
+ .footpanel > ul
+ {
+    list-style: none;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px;
+   
+ }
+ .footpanel>ul>p
+ {
+    font-size: large;
+ }
+ .lastpanel
+ {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+ }
+ .lastpanel>p
+ {
+    padding: 20px;
+ }
+ #lmore
+ {
+    background-color: blue;
+    color: white;
+ }
+ #porder
+ {
+    background-color: #fff;
+    color: blue;
+    border: 1px solid blue;
+ }
+ #porder:hover
+ {
+    background-color: blue;
+    color: white;
+ }
+ #oneb
+ {
+    background-color: #fff;
+    color: blue;
+    border: 1px solid blue;
+ }
+ #oneb:hover
+ {
+    background-color: blue;
+    color: white;
+ }
